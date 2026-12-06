@@ -9,7 +9,7 @@
 
 <p align="center">
   <a href="https://indowebster.com/main/tujuh-pulau/"><b>▶ Main sekarang</b></a> ·
-  <a href="https://indowebster.com/download/ntp/">Unduh versi desktop</a> ·
+  <a href="https://github.com/batamania/negeri-tujuh-pulau/releases/latest">Unduh versi desktop</a> ·
   <a href="https://youtu.be/DrlzfYYV-XQ">Trailer</a> ·
   <a href="https://forum.idws.id/forums/negeri-tujuh-pulau.756/">Forum</a> ·
   <a href="https://negeritujuhpulau.fandom.com/id/wiki/Negeri_Tujuh_Pulau">Wiki</a>
