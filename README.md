@@ -42,7 +42,7 @@ Selain petualangan di dunia lama, ada mode membangun kota ([main di sini](https:
 
 - **Batam Raya**: mulai dari pulau kosong. Bangun jalan, listrik, air dan kawasan, hadapi bencana, lalu
   selesaikan Proyek Besar sampai jadi kota.
-- **Batam Cakrawala** ([main di sini](https://indowebster.com/main/tujuh-pulau/batam-raya/?cakrawala), lalu Menu → Kota baru → Batam Cakrawala): kebalikannya.
+- **Batam Cakrawala** (di dalam [Negeri Tujuh Pulau](https://indowebster.com/main/tujuh-pulau/): Batam Raya → Menu → Kota baru → Batam Cakrawala): kebalikannya.
   Kamu memegang Pulau Batam yang sudah berdiri, lalu mengelola dan merenovasinya.
 
 ### Batam Cakrawala: Batam per 5 Desember 2026
