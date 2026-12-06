@@ -42,9 +42,30 @@ Selain petualangan di dunia lama, ada mode membangun kota ([main di sini](https:
 
 - **Batam Raya**: mulai dari pulau kosong. Bangun jalan, listrik, air dan kawasan, hadapi bencana, lalu
   selesaikan Proyek Besar sampai jadi kota.
-- **Batam Cakrawala**: kebalikannya. Pulau Batam sudah berdiri, dengan Nagoya, Batam Centre, Muka Kuning, Hang Nadim
-  dan waduk di posisi aslinya. Kamu jadi Nakhoda Kota yang mengelola dan merenovasi kota: urus macet, banjir, air dan
-  listrik. Kabar nyata dari Batam bisa muncul sebagai kejadian di kota.
+- **Batam Cakrawala** ([main di sini](https://indowebster.com/main/tujuh-pulau/batam-raya/?cakrawala), lalu Menu → Kota baru → Batam Cakrawala): kebalikannya.
+  Kamu memegang Pulau Batam yang sudah berdiri, lalu mengelola dan merenovasinya.
+
+### Batam Cakrawala: Batam per 5 Desember 2026
+
+Kota awalnya diambil dari data nyata, bukan dikarang:
+
+- **Peta** dari OpenStreetMap dan data ketinggian tanah. Nagoya, Batam Centre, Muka Kuning, Sekupang, Hang Nadim, Waduk
+  Duriangkang dan puluhan landmark ada di posisi aslinya.
+- **Angka hari pertama:** 1,31 juta warga, listrik 930 MW untuk beban puncak 780 MW, air 4.630 liter/detik untuk kebutuhan
+  4.600 liter/detik. Cadangan airnya tipis sejak awal.
+- **Masalah bawaan:** air waduk yang pas-pasan, TPA Telaga Punggur yang hampir penuh, makam yang hampir penuh, pengangguran,
+  dan banjir di titik-titik langganan saat hujan.
+- **Pendatang:** tiap bulan ribuan orang datang lewat pelabuhan (lebih ramai sesudah Lebaran) dan butuh rumah serta kerja.
+  Pilihan "Utamakan KTP Batam" punya untung dan rugi.
+- **Waktu berjalan:** jam sibuk pagi dan sore, beban listrik malam, serta kalender Batam (Ramadan, Lebaran, Imlek, libur
+  Singapura).
+- **Kabar nyata jadi patch:** berita Batam dimasukkan ke game. Proyek pemerintah dari berita muncul sendiri di kotamu dan
+  tidak memakai kas kamu. Patch pertama: gas Lapangan Mako yang ditargetkan menopang listrik Batam akhir 2027.
+- **Tidak ada solusi sekali klik:** IPA baru, PLTG, TPA baru, Rusunawa dan pajak semuanya punya harga, jadi kamu harus
+  memilih seperti main catur.
+
+Jabatan dan lembaga di game ini fiksi (kamu = Nakhoda Kota). Angka awalnya dari data, tapi yang terjadi sesudahnya adalah
+permainan, bukan ramalan tentang Batam.
 
 ## Main yang lain, satu akun
 
