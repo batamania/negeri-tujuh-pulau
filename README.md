@@ -32,10 +32,24 @@ tokoh, ikut armada, dan pelan-pelan melihat drone dan aplikasi pesan-antar dari 
 - **Ekspedisi**: berburu di pulau-pulau Barelang, lawan penunggu dan bos acak.
 - **Armada**: gabung dengan pemain lain, ikut Serbuan Kabut, Pengepungan dan Perang Mahkota.
 - **Warung**: dagang barang dengan pemain lain.
-- **Mode Bandar**: bangun kota Batam Raya lengkap dengan bencana dan proyek besar.
 - **Acara rutin**: Lomba Sampan, Bos Dunia, Pamer Mingguan, dan musim 35 hari dengan dunia yang berubah.
 
 ![Peta Negeri](media/shot-2-peta.png)
+
+## Mode kota: Batam Raya dan Batam Cakrawala
+
+Selain petualangan di dunia lama, ada mode membangun kota ([main di sini](https://indowebster.com/main/tujuh-pulau/batam-raya/)):
+
+- **Batam Raya**: mulai dari pulau kosong. Bangun jalan, listrik, air dan kawasan, hadapi bencana, lalu
+  selesaikan Proyek Besar sampai jadi kota.
+- **Batam Cakrawala**: kebalikannya. Pulau Batam sudah berdiri, dengan Nagoya, Batam Centre, Muka Kuning, Hang Nadim
+  dan waduk di posisi aslinya. Kamu jadi Nakhoda Kota yang mengelola dan merenovasi kota: urus macet, banjir, air dan
+  listrik. Kabar nyata dari Batam bisa muncul sebagai kejadian di kota.
+
+## Main yang lain, satu akun
+
+- **[Kuis IDWS](https://indowebster.com/main/kuis/)**: ruang kuis live dengan puluhan jenis permainan kata dan tebakan.
+- **[Arkade](https://indowebster.com/main/)**: 17 game kecil di indowebster.com. Main sebentar dan kampungmu dapat hadiah.
 
 ## Adil untuk semua pemain
 
