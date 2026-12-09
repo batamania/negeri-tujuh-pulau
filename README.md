@@ -67,6 +67,23 @@ Kota awalnya diambil dari data nyata, bukan dikarang:
 Jabatan dan lembaga di game ini fiksi (kamu = Nakhoda Kota). Angka awalnya dari data, tapi yang terjadi sesudahnya adalah
 permainan, bukan ramalan tentang Batam.
 
+### Kode Nakhoda: cheat iseng Batam Cakrawala
+
+Ketuk nama kota di atas layar 5 kali (PC: Shift+K) untuk membuka **Konsol Nakhoda**, lalu ketik serial. Serial resmi
+dari kasino, boleh langsung dipakai:
+
+| Kode | Efek | Serial |
+| --- | --- | --- |
+| Keping Nakhoda | Kas tidak turun di bawah 5 triliun Keping | `IDWSN3-YDS5-J37` |
+| Bangun Gratis | Bangun dan bongkar tanpa biaya | `IDWSN3-5NMY-P38` |
+| Langit Cerah | Bencana baru tidak datang | `IDWSN3-KS32-Q5J` |
+| Utang Lunas | Layanan kota tidak dimatikan di batas utang | `IDWSN3-2U67-XMM` |
+
+Mau serial sendiri? Jawab teka-teki ini di Konsol: *Di bukit dekat Batam Centre berdiri huruf-huruf raksasa yang menyapa
+setiap tamu, mirip tulisan di bukit Hollywood. Tulisan itu juga ada di peta Batam Cakrawala. Apa bunyinya?*
+Kota yang menyalakan kode tetap bisa dimainkan, tapi keluar dari Peringkat Nakhoda sampai Kota baru. Detail:
+[wiki Kode Nakhoda](https://negeritujuhpulau.fandom.com/id/wiki/Kode_Nakhoda).
+
 ## Main yang lain, satu akun
 
 - **[Kuis IDWS](https://indowebster.com/main/kuis/)**: ruang kuis live dengan puluhan jenis permainan kata dan tebakan.
